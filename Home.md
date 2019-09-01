@@ -34,6 +34,16 @@ public function getVerifiedSubscribers(){
 }
 ```
 
+### Event Listener
+
+You can listen to the beforeVerificationMailSend and write some functionality
+
+```php
+Event::listen('fytinnovations.userconnect.beforeVerificationMailSend', function($subscriber) {
+    //Making a API Call        
+});
+```
+
 ## Custom Component
 
 You can follow this [guide](https://octobercms.com/docs/cms/components#customizing-default-markup) to override the default component markup
