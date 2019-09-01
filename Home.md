@@ -36,4 +36,4 @@ public function getVerifiedSubscribers(){
 
 ## Custom Component
 
-You can follow this [guide](https://octobercms.com/docs/cms/components#customizing-default-markup) to overriding the default component markup
+You can follow this [guide](https://octobercms.com/docs/cms/components#customizing-default-markup) to override the default component markup
